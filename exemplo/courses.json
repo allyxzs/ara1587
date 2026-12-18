@@ -1,0 +1,59 @@
+{
+  "courses": [
+    {
+      "label": "Primary school · year",
+      "monthly": 1450,
+      "months": 12,
+      "enrollment_fee": 1450,
+      "material_fee": 600,
+      "months_attended": 4,
+      "refund_percent": 70,
+      "auto_renew": true,
+      "late_fee_percent": 2
+    },
+    {
+      "label": "Coding bootcamp",
+      "monthly": 890,
+      "months": 6,
+      "enrollment_fee": 500,
+      "material_fee": 150,
+      "months_attended": 2,
+      "refund_percent": 40,
+      "auto_renew": false,
+      "late_fee_percent": 5
+    },
+    {
+      "label": "Music school",
+      "monthly": 320,
+      "months": 10,
+      "enrollment_fee": 160,
+      "material_fee": 90,
+      "months_attended": 7,
+      "refund_percent": 80,
+      "auto_renew": true,
+      "late_fee_percent": 2
+    },
+    {
+      "label": "Exam prep course",
+      "monthly": 540,
+      "months": 8,
+      "enrollment_fee": 270,
+      "material_fee": 980,
+      "months_attended": 1,
+      "refund_percent": 50,
+      "auto_renew": false,
+      "late_fee_percent": 10
+    },
+    {
+      "label": "Language school kids",
+      "monthly": 430,
+      "months": 12,
+      "enrollment_fee": 430,
+      "material_fee": 240,
+      "months_attended": 9,
+      "refund_percent": 60,
+      "auto_renew": true,
+      "late_fee_percent": 2
+    }
+  ]
+}
